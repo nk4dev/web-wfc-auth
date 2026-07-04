@@ -31,7 +31,7 @@ HTTPS が必要な場合は [mkcert](https://github.com/FiloSottile/mkcert) な�
 実機でカードをかざして取得した UID をハッシュ化します（生の UID は保存しません）。
 
 ```bash
-npm run register -- "04:A3:2F:1B:E9:01:80"
+npm run register -- "<NFC_カードハッシュ>"
 ```
 
 出力されたハッシュを `.env` に設定します（`.env.example` を参照）。
